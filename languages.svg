@@ -3,7 +3,7 @@
 <text class="h" x="0" y="20">Languages across my project repos</text>
 <text x="0" y="55">Java</text>
 <rect x="150" y="45" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
-<rect x="150" y="45" width="147" height="10" rx="5" fill="#b07219"/>
+<rect x="150" y="45" width="148" height="10" rx="5" fill="#b07219"/>
 <text class="v" x="524" y="55">41.0%</text>
 <text x="0" y="85">JavaScript</text>
 <rect x="150" y="75" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
@@ -16,7 +16,7 @@
 <text x="0" y="145">CSS</text>
 <rect x="150" y="135" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
 <rect x="150" y="135" width="39" height="10" rx="5" fill="#563d7c"/>
-<text class="v" x="524" y="145">11.0%</text>
+<text class="v" x="524" y="145">10.9%</text>
 <text x="0" y="175">HTML</text>
 <rect x="150" y="165" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
 <rect x="150" y="165" width="34" height="10" rx="5" fill="#e34c26"/>
