@@ -4,14 +4,14 @@
 <text x="0" y="55">Java</text>
 <rect x="150" y="45" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
 <rect x="150" y="45" width="149" height="10" rx="5" fill="#b07219"/>
-<text class="v" x="524" y="55">41.3%</text>
+<text class="v" x="524" y="55">41.4%</text>
 <text x="0" y="85">JavaScript</text>
 <rect x="150" y="75" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
 <rect x="150" y="75" width="61" height="10" rx="5" fill="#f1e05a"/>
 <text class="v" x="524" y="85">16.9%</text>
 <text x="0" y="115">TypeScript</text>
 <rect x="150" y="105" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
-<rect x="150" y="105" width="47" height="10" rx="5" fill="#3178c6"/>
+<rect x="150" y="105" width="46" height="10" rx="5" fill="#3178c6"/>
 <text class="v" x="524" y="115">12.9%</text>
 <text x="0" y="145">CSS</text>
 <rect x="150" y="135" width="360" height="10" rx="5" fill="#8b949e" fill-opacity="0.25"/>
